@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gael Alves — Portfolio</title>
+  <meta name="description" content="Developer Portfolio: projects, skills and contact." />
+
+  <meta property="og:title" content="Gael Alves — Portfolio" />
+  <meta property="og:description" content="Developer Portfolio: projects, skills and contact." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://github.com/gaelalvesbusiness-ops" />
+  <meta property="og:image" content="/assets/og-image.png" />
+
+  <link rel="icon" href="/assets/favicon.ico" />
+
+  <!-- Google Fonts: Modern Premium Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Desktop Only (>768px) -->
+  <link rel="stylesheet" href="styles.css?v=11" media="(min-width: 769px)" />
+  <!-- Mobile Only (<=768px) -->
+  <link rel="stylesheet" href="mobile.css?v=2" media="(max-width: 768px)" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  
+  <!-- Animation Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=translate" />
+  
+  <!-- Mobile Dropdown Centering Fix (Inline for maximum priority) -->
+  <style>
+    @media (max-width: 768px) {
+      .dropdown-content.show,
+      #language-options.show {
+        display: flex !important;
+        position: fixed !important;
+        top: 50% !important;
+        left: 50% !important;
+        right: auto !important;
+        bottom: auto !important;
+        transform: translate(-50%, -50%) !important;
+        width: 90% !important;
+        max-width: 340px !important;
+        margin: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Animated Background Orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  
+  <div id="mouse-glow"></div>
+  <a class="skip-link" href="#conteudo" data-i18n="nav.skip">Skip to content</a>
+
+  <header>
+    <div class="container nav" role="navigation" aria-label="Principal">
+      <div class="brand">
+        <span class="brand-desktop">Gael Alves</span>
+        <span class="brand-mobile">Gael<br>Alves</span>
+      </div>
+      <nav class="nav-actions" aria-label="Sections">
+        <a href="#sobre" data-i18n="nav.about">About</a>
+        <a href="#habilidades" data-i18n="nav.skills">Skills</a>
+        <a href="#projetos" data-i18n="nav.projects">Projects</a>
+        <a href="#experiencia" data-i18n="nav.experience">Experience</a>
+        
+        <!-- Suno Music Button -->
+        <button class="suno-music-btn" id="suno-music-btn" aria-label="Open Music Player">
+          <img src="img/suno.jpeg" alt="Music">
+        </button>
+
+        <div class="dropdown language-selector">
+          <a href="#" class="translate-btn" onclick="return false;" aria-label="Select language">
+            <span class="menu-icon">
+              <span class="material-symbols-outlined">translate</span>
+            </span>
+          </a>
+          <div class="dropdown-content" id="language-options"></div>
+        </div>
+
+        <button id="spotify-header-btn" class="spotify-header-btn" style="display:none;"><i class="fa-brands fa-spotify"></i></button>
+        <button id="themeToggle" class="btn" aria-pressed="false" aria-label="Toggle theme">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <section class="hero" id="home"><div class="background-blobs">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+</div>
+      <h1 class="start-title" data-i18n="hero.title">Full Stack Engineer</h1>
+      <div class="hero-tags">
+        <div class="hero-tag-wrapper">
+          <span class="hero-tag" data-i18n="hero.tag1">Full Stack</span>
+          <div class="hero-tag-tooltip">
+            <h4 data-i18n="hero.tag1_title">Full-Stack Development</h4>
+            <ul>
+              <li data-i18n="hero.tag1_item1">🌐 Node.js, TypeScript, React, Next.js</li>
+              <li data-i18n="hero.tag1_item2">☁️ Custom platforms & web systems</li>
+              <li data-i18n="hero.tag1_item3">🔌 REST APIs & integrations</li>
+              <li data-i18n="hero.tag1_item4">🗄️ PostgreSQL & data modeling</li>
+              <li data-i18n="hero.tag1_item5">🔒 Auth & access control</li>
+              <li data-i18n="hero.tag1_item6">🚀 Cloud deployment & Docker</li>
+            </ul>
+          </div>
+        </div>
+        <span class="hero-tag-divider">•</span>
+        <div class="hero-tag-wrapper">
+          <span class="hero-tag" data-i18n="hero.tag2">APIs</span>
+          <div class="hero-tag-tooltip">
+            <h4 data-i18n="hero.tag2_title">APIs & Integrations</h4>
+            <ul>
+              <li data-i18n="hero.tag2_item1">🔌 REST API development</li>
+              <li data-i18n="hero.tag2_item2">🔗 External system integrations</li>
+              <li data-i18n="hero.tag2_item3">🤝 Third-party services</li>
+              <li data-i18n="hero.tag2_item4">⚙️ Business rules</li>
+              <li data-i18n="hero.tag2_item5">🔐 Authentication & authorization</li>
+              <li data-i18n="hero.tag2_item6">📦 Data processing pipelines</li>
+            </ul>
+          </div>
+        </div>
+        <span class="hero-tag-divider">•</span>
+        <div class="hero-tag-wrapper">
+          <span class="hero-tag" data-i18n="hero.tag3">PostgreSQL</span>
+          <div class="hero-tag-tooltip">
+            <h4 data-i18n="hero.tag3_title">Databases & Geospatial</h4>
+            <ul>
+              <li data-i18n="hero.tag3_item1">🗄️ PostgreSQL modeling</li>
+              <li data-i18n="hero.tag3_item2">🗺️ PostGIS & spatial queries</li>
+              <li data-i18n="hero.tag3_item3">📍 Geolocation features</li>
+              <li data-i18n="hero.tag3_item4">🧭 Maps & geocoding</li>
+              <li data-i18n="hero.tag3_item5">📊 Dashboards & reports</li>
+              <li data-i18n="hero.tag3_item6">📈 Data visualization</li>
+            </ul>
+          </div>
+        </div>
+        <span class="hero-tag-divider">•</span>
+        <div class="hero-tag-wrapper">
+          <span class="hero-tag" data-i18n="hero.tag4">Dashboards</span>
+          <div class="hero-tag-tooltip">
+            <h4 data-i18n="hero.tag4_title">Admin & Management Platforms</h4>
+            <ul>
+              <li data-i18n="hero.tag4_item1">🛠️ Administrative systems</li>
+              <li data-i18n="hero.tag4_item2">📋 Management platforms</li>
+              <li data-i18n="hero.tag4_item3">📊 Dashboards & reports</li>
+              <li data-i18n="hero.tag4_item4">📱 Responsive UI</li>
+              <li data-i18n="hero.tag4_item5">♿ Accessible interfaces</li>
+              <li data-i18n="hero.tag4_item6">☁️ Cloud & deploy environments</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="#projetos" data-i18n="hero.btn_projects">View projects</a>
+        <a id="resume-link" class="btn primary" href="Matheus-Schumacher-Resume.html" target="_blank" data-i18n="hero.btn_resume">Resume</a>
+        <a class="btn primary" href="https://github.com/gaelalvesbusiness-ops" target="_blank" rel="noopener">
+           GitHub
+           <img src="img/github.png" alt="GitHub" class="icon">
+        </a>
+      </div>
+    </section>
+
+<section id="sobre">
+  <h2 data-i18n="about.title">About</h2>
+  <div class="sobre-content">
+    <div class="profile-wrapper">
+    <img src="img/backmeground.png" alt="Profile" class="profile"></div>
+    <p class="trajetoria-resumida" data-i18n="about.summary">
+      Full-Stack Developer with <strong>6 years of experience</strong> building web systems, custom platforms, APIs, and data-oriented applications. Strong experience with <strong>Node.js, TypeScript, React, Next.js, and PostgreSQL</strong> — covering frontend and backend, database modeling, APIs, integrations, authentication, business rules, and deployment. I work across architecture, UI, APIs, dashboards, and geospatial features. ML/NLP is not my specialty; I contribute by integrating AI solutions into systems, APIs, backend, and infrastructure.
+    </p>
+
+    <div class="carousel-container" style="display: none;">
+      <div id="trajetoria-carousel" class="owl-carousel owl-theme">
+        <div class="item">
+          <h3><span data-i18n="about.story_title">My Story</span></h3>
+          <p data-i18n="about.story_p1">
+            Full-Stack Developer with 6 years of experience building web systems, custom platforms, APIs, and data-oriented applications.
+          </p>
+        </div>
+        </div>
+    </div>
+
+    <button id="toggle-trajetoria" data-i18n="about.btn_more" style="display:none;">More Details</button>
+  </div>
+</section>
+
+
+    <section id="habilidades">
+   <h2>
+    <span class="titulo-icone" id="habilidades-icone">
+      <i class="fa-solid fa-circle-info"></i>
+       <span class="tooltip" id="habilidades-tooltip">
+  <button class="tooltip-close" id="tooltip-close">×</button>
+  <span data-i18n="skills.guide_title">📊 Level Guide</span>
+  <ul>
+    <li>
+      <strong data-i18n="skills.lvl1">Lv.1 – Beginner</strong>
+      <ul>
+        <li data-i18n="skills.lvl1_d1">Knows basic concepts and theoretical fundamentals.</li>
+        <li data-i18n="skills.lvl1_d2">Needs guidance and guided examples.</li>
+      </ul>
+    </li>
+    <li>
+      <strong data-i18n="skills.lvl2">Lv.2 – Apprentice</strong>
+      <ul>
+        <li data-i18n="skills.lvl2_d1">Implements simple exercises and small projects with supervision.</li>
+        <li data-i18n="skills.lvl2_d2">Understands basic logic and simple structures.</li>
+      </ul>
+    </li>
+    <li>
+      <strong data-i18n="skills.lvl3">Lv.3 – Junior Initial</strong>
+      <ul>
+        <li data-i18n="skills.lvl3_d1">Develops simple projects autonomously.</li>
+        <li data-i18n="skills.lvl3_d2">Uses support tools and basic debugging.</li>
+      </ul>
+    </li>
+    <li>
+      <strong data-i18n="skills.lvl4">Lv.4 – Junior</strong>
+      <ul>
+        <li data-i18n="skills.lvl4_d1">Plans and executes small projects with understanding of basic architecture.</li>
+        <li data-i18n="skills.lvl4_d2">Needs supervision in complex design choices or code patterns.</li>
+      </ul>
+    </li>
+    <li>
+      <strong data-i18n="skills.lvl5">Lv.5 – Mid-Level Initial</strong>
+      <ul>
+        <li data-i18n="skills.lvl5_d1">Applies best practices and refactors code.</li>
+        <li data-i18n="skills.lvl5_d2">Delivers simple to intermediate projects with minimal supervision.</li>
+      </ul>
+    </li>
+    <li>
+      <strong data-i18n="skills.lvl6">Lv.6 – Mid-Level</strong>
+      <ul>
+        <li data-i18n="skills.lvl6_d1">Completes intermediate projects consistently.</li>
+        <li data-i18n="skills.lvl6_d2">Organizes code, modularizes, and applies basic patterns.</li>
+        <li data-i18n="skills.lvl6_d3">Resolves problems confidently, seeking help only in complex cases.</li>
+      </ul>
+    </li>
+    <li>
+      <strong data-i18n="skills.lvl7">Lv.7 – Senior</strong>
+      <ul>
+        <li data-i18n="skills.lvl7_d1">Resolves complex challenges reliably.</li>
+        <li data-i18n="skills.lvl7_d2">Chooses appropriate tools, libraries, and frameworks.</li>
+        <li data-i18n="skills.lvl7_d3">Contributes to system architecture and design decisions.</li>
+      </ul>
+    </li>
+    <li>
+      <strong data-i18n="skills.lvl8">Lv.8 – Advanced</strong>
+      <ul>
+        <li data-i18n="skills.lvl8_d1">Masters frameworks, tools, and advanced best practices.</li>
+        <li data-i18n="skills.lvl8_d2">Optimizes existing solutions and acts as a mentor to juniors and mid-levels.</li>
+        <li data-i18n="skills.lvl8_d3">Improves system performance, scalability, and maintenance.</li>
+      </ul>
+    </li>
+    <li>
+      <strong data-i18n="skills.lvl9">Lv.9 – Specialist</strong>
+      <ul>
+        <li data-i18n="skills.lvl9_d1">Creates complex, robust, and innovative solutions consistently.</li>
+        <li data-i18n="skills.lvl9_d2">Leads critical projects and high-impact technical decisions.</li>
+        <li data-i18n="skills.lvl9_d3">Is a technical reference in the field.</li>
+      </ul>
+    </li>
+    <li>
+      <strong data-i18n="skills.lvl10">Lv.10 – Technical Leader / Master</strong>
+      <ul>
+        <li data-i18n="skills.lvl10_d1">Defines technical standards and guidelines for the team or organization.</li>
+        <li data-i18n="skills.lvl10_d2">Combines deep technical expertise with strategic business vision.</li>
+        <li data-i18n="skills.lvl10_d3">Teaches, forms teams, and influences strategic and technical decisions.</li>
+      </ul>
+    </li>
+  </ul>
+</span>
+
+
+    </span><span data-i18n="skills.title">Skills</span>
+  </h2>
+  <div class="skills-filter-container">
+  <input type="text" id="skills-search" placeholder="Filter skills..." data-i18n-placeholder="skills.filter_placeholder" />
+  <div id="active-filters" class="active-filters"></div>
+</div>
+  <div id="habilidades-carousel" class="owl-carousel owl-theme">
+
+    <div class="habilidade-card">
+      <h3 class="skill-title"><i class="fa-solid fa-code"></i> <span data-i18n="skills.cat_languages">Languages</span></h3>
+      <div class="skills-container">
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/python.svg" alt="icone" class="skill-icon">Python ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/javascript.svg" alt="javascript" class="skill-icon">JavaScript ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/typescript.svg" alt="icone" class="skill-icon">Typescript ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/rust.svg" alt="icone" class="skill-icon">Rust ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/html-5.svg" alt="icone" class="skill-icon">HTML ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/css-3.svg" alt="icone" class="skill-icon">CSS ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/csharp.svg" alt="icone" class="skill-icon">C#/.NET</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/go.svg" alt="icone" class="skill-icon">Golang</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/java.svg" alt="icone" class="skill-icon">Java</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/php.svg" alt="icone" class="skill-icon">PHP</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/c.svg" alt="icone" class="skill-icon">C</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/dart.svg" alt="icone" class="skill-icon">Dart</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/kotlin.svg" alt="icone" class="skill-icon">Kotlin</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/delphi.svg" alt="icone" class="skill-icon">Delphi</span><span class="level">Lvl 6</span></div><div class="xp-bar"><div class="xp-progress" style="width:60%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/solidity.svg" alt="icone" class="skill-icon skill-icon-black">Solidity</span><span class="level">Lvl 6</span></div><div class="xp-bar"><div class="xp-progress" style="width:60%"></div></div></div>
+      </div>
+    </div>
+
+<div class="habilidade-card">
+      <h3 class="skill-title"><i class="fa-solid fa-cubes"></i><span data-i18n="skills.cat_frameworks">Frameworks</span></h3>
+      <div class="skills-container">
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/node-js.svg" alt="icone" class="skill-icon">Node.js ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/react.svg" alt="icone" class="skill-icon">React & React Native ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-wand-magic-sparkles skill-icon"></i>GSAP ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-film skill-icon"></i>Framer Motion ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/redux.svg" alt="icone" class="skill-icon">Redux ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-language skill-icon"></i>i18n ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/next-dot-js.svg" alt="icone" class="skill-icon skill-icon-black">Next.js</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/flutter.svg" alt="icone" class="skill-icon">Flutter</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/socket-io.svg" alt="icone" class="skill-icon">Socket.io</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-desktop skill-icon"></i>Electron</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/angular.svg" alt="icone" class="skill-icon">Angular</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/styled-components.svg" alt="icone" class="skill-icon skill-icon-black" style="width: 35px;height: 35px;">Styled Components</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/nuxt-2.svg" alt="icone" class="skill-icon">Nuxt.js</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/fastapi-1.svg" alt="icone" class="skill-icon">FastAPI</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/vue.svg" alt="icone" class="skill-icon">Vue</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/bootstrap-5-1.svg" alt="icone" class="skill-icon">Bootstrap</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/expressjs.svg" alt="icone" class="skill-icon skill-icon-black">Express.js</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/fastify.svg" alt="icone" class="skill-icon skill-icon-black">Fastify</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/aspnet-svgrepo-com.svg" alt="icone" class="skill-icon skill-icon-black">ASP.NET</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/Streamlit.svg" alt="icone" class="skill-icon">Streamlit</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/chartjs.webp" alt="icone" class="skill-icon">Chart.js</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/laravel-2.svg" alt="icone" class="skill-icon">Laravel</span><span class="level">Lvl 6</span></div><div class="xp-bar"><div class="xp-progress" style="width:60%"></div></div></div>
+      </div>
+    </div>
+   
+    <div class="habilidade-card">
+      <h3 class="skill-title"><i class="fa-solid fa-network-wired"></i><span data-i18n="skills.cat_apis">APIs</span></h3>
+      <div class="skills-container">
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/stripe.svg" alt="icone" class="skill-icon">Stripe ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-handshake skill-icon"></i>Mercado Pago ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/prisma-2.svg" alt="icone" class="skill-icon skill-icon-black">Prisma ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-anchor skill-icon"></i>Webhooks ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/docker-4.svg" alt="icone" class="skill-icon">Docker</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/restful.webp" alt="icone" class="skill-icon skill-icon-black">RESTful</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/google-cloud-1.svg" alt="icone" class="skill-icon" style="width: 35px;height: 35px;">Google Cloud</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/aws-2.svg" alt="icone" class="skill-icon skill-icon-black" style="width: 35px;height: 35px;">AWS Cloud</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/kubernets.svg" alt="icone" class="skill-icon">Kubernetes</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-brands fa-whatsapp skill-icon"></i>WhatsApp Cloud API</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/azure-2.svg" alt="icone" class="skill-icon" style="width: 35px;height: 35px;">Microsoft Azure</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/paypal-4.svg" alt="icone" class="skill-icon">PayPal</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/facebook-3-2.svg" alt="icone" class="skill-icon" style="width: 35px;height: 35px;">Facebook Graph</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/windows.svg" alt="icone" class="skill-icon skill-icon-black">WinAPI</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-credit-card skill-icon"></i>Pagar.me</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+      </div>
+    </div>
+    <div class="habilidade-card">
+      <h3 class="skill-title"><i class="fa-solid fa-toolbox"></i><span data-i18n="skills.cat_tools">Tools</span></h3>
+      <div class="skills-container">
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/visual-studio-code-1.svg" alt="icone" class="skill-icon">VSCode ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/firebase-1.svg" alt="icone" class="skill-icon">Firebase ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-server skill-icon"></i>PM2 ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-cubes skill-icon"></i>SOLID ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-broom skill-icon"></i>Clean Code ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/github-icon-2.svg" alt="icone" class="skill-icon">GitHub ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/vitejs.svg" alt="icone" class="skill-icon">Vite ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/postman.svg" alt="icone" class="skill-icon">Postman</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/eslint-1.svg" alt="icone" class="skill-icon">ESLint</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-terminal skill-icon"></i>SSH/Putty</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-clock skill-icon"></i>Cron Jobs</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-brands fa-linux skill-icon"></i>Linux CLI</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-rotate skill-icon"></i>CI/CD Pipelines</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/antigravity.webp" alt="icone" class="skill-icon">Antigravity</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/figma-icon.svg" alt="icone" class="skill-icon">Figma</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/Jira.svg" alt="icone" class="skill-icon skill-icon-black">Jira</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/linear.svg" alt="icone" class="skill-icon skill-icon-black">Linear</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/jenkins-1.svg" alt="icone" class="skill-icon">Jenkins</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/cypress-1.svg" alt="icone" class="skill-icon skill-icon-black">Cypress</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/TrueStudio.webp" alt="icone" class="skill-icon">TrueStudio</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/ibexpert.webp" alt="icone" class="skill-icon">IBExpert</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/DBEAVER.webp" alt="icone" class="skill-icon">DBeaver</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/rabbitmq.svg" alt="icone" class="skill-icon">RabbitMQ</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/nginx.svg" alt="icone" class="skill-icon">Nginx</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-lock skill-icon"></i>Let's Encrypt</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/stitch.webp" alt="icone" class="skill-icon">Stitch</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/adobe-photoshop-2.svg" alt="icone" class="skill-icon" style="width: 35px;height: 35px;">Adobe Photoshop</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/excel-4.svg" alt="icone" class="skill-icon">Excel</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/davinci-resolve.svg" alt="icone" class="skill-icon" style="width: 35px;height: 35px;">DaVince Resolve</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+      </div>
+    </div>
+
+    <div class="habilidade-card">
+      <h3 class="skill-title"><i class="fa-solid fa-database"></i><span data-i18n="skills.cat_databases">Databases</span></h3>
+      <div class="skills-container">
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/postgresql.svg" alt="icone" class="skill-icon">PostgreSQL ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-fire skill-icon"></i>Firestore ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/sqlite-svgrepo-com.svg" alt="icone" class="skill-icon skill-icon-black">SQLite</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-server skill-icon"></i>Redis</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/mysql-logo-pure.svg" alt="icone" class="skill-icon skill-icon-black">MySQL</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/microsoftsqlserver-svgrepo-com.svg" alt="icone" class="skill-icon skill-icon-black" style="width: 35px;height: 35px;">Microsoft SQL Server</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/mongodb-icon-1.svg" alt="icone" class="skill-icon">MongoDB</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/firebird.svg" alt="icone" class="skill-icon skill-icon-black">Firebird</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+      </div>
+    </div>
+
+    <div class="habilidade-card">
+      <h3 class="skill-title"><i class="fa-solid fa-shield-halved"></i><span data-i18n="skills.cat_security">Security & Integrity</span></h3>
+      <div class="skills-container">
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-shield-cat skill-icon"></i>OWASP ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-user-shield skill-icon"></i>Zero-Trust Architecture ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/jwt-3.svg" alt="icone" class="skill-icon">JWT / PASETO</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-lock"></i>bcrypt</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-hashtag"></i>CRC32</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-shield-halved"></i>SSL/TLS</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-bug skill-icon"></i>XSS Prevention</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-database skill-icon"></i>SQL Injection Prevention</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-gauge skill-icon"></i>Rate Limiting</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-user-lock skill-icon"></i>Data Privacy</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-lock"></i>SHA-256</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-tree"></i>Merkle Tree</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-key"></i>AES</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-globe skill-icon"></i>CORS Policies</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+      </div>
+    </div>
+
+    <div class="habilidade-card">
+      <h3 class="skill-title"><i class="fa-solid fa-brain"></i><span data-i18n="skills.cat_ai">AI & DeepLearning</span></h3>
+      <div class="skills-container">
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-network-wired skill-icon"></i>LAM Architectures ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/fastmcp.svg" alt="icone" class="skill-icon skill-icon-black" style="width: 35px;height: 35px;">MCP (Model Context Protocol) ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-diagram-project skill-icon"></i>LLM Orchestration ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/claude-logo.svg" alt="icone" class="skill-icon">Claude Code ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/gemini-color.svg" alt="icone" class="skill-icon">Gemini API ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/claude-logo.svg" alt="icone" class="skill-icon">Claude</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-database skill-icon"></i>RAG Pipelines</span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-microphone skill-icon"></i>Whisper</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/huggingface-2.svg" alt="icone" class="skill-icon">HuggingFace</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/chatgpt-6.svg" alt="icone" class="skill-icon skill-icon-black">ChatGPT</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/gemini-color.svg" alt="icone" class="skill-icon">Function Gemma</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-wrench skill-icon"></i>Model Fine-Tuning</span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/colab.webp" alt="icone" class="skill-icon">Colab</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/tensorflow-2.svg" alt="icone" class="skill-icon">TensorFlow</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/pytorch.svg" alt="icone" class="skill-icon">PyTorch</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/keras-svgrepo-com.svg" alt="icone" class="skill-icon skill-icon-black">Keras</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/yolo.svg" alt="icone" class="skill-icon skill-icon-white">Yolo</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/opencv.webp" alt="icone" class="skill-icon skill-icon-black">OpenCV</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/elevenlabs.svg" alt="icone" class="skill-icon skill-icon-black">ElevenLabs</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/notebooklm.svg" alt="icone" class="skill-icon skill-icon-black">NotebookLM</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-computer skill-icon"></i>Ollama</span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+      </div>
+    </div>
+    
+    <div class="habilidade-card">
+      <h3 class="skill-title"><i class="fa-solid fa-microchip"></i><span data-i18n="skills.cat_electronics">Electronics</span></h3>
+      <div class="skills-container">
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/component.svg" alt="icone" class="skill-icon skill-icon-white" style="width: 35px;height: 35px;"> <span data-i18n="skills.elec_components">Resistor, Capacitor, Diode</span> ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><img src="img/xfce-sensors-svgrepo-com.svg" alt="icone" class="skill-icon skill-icon-black" style="width: 35px;height: 35px;"> <span data-i18n="skills.elec_sensors">Sensors {light, temperature, pressure, humidity, distance, ...}</span> ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-bolt skill-icon"></i> <span data-i18n="skills.elec_power">Power Drivers {SCR, TRIAC, DIAC, Optocouplers}</span> ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/logic-gate-xor-svgrepo-com.svg" alt="icone" class="skill-icon skill-icon-black" style="width: 35px;height: 35px;"> <span data-i18n="skills.elec_logic">Logic Gates {AND, OR, NOT...}</span></span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-diagram-next skill-icon"></i> <span data-i18n="skills.elec_seq">Sequential Systems {Flip-Flops, Registers, Counters, ...}</span></span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/microcontroller.svg" alt="icone" class="skill-icon skill-icon-white"> <span data-i18n="skills.elec_micro">Microcontrollers</span></span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-gears"></i> <span data-i18n="skills.elec_actuators">Actuators {open valve, turn motor, activate load}</span></span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/Transistor.svg" alt="icone" class="skill-icon skill-icon-black"> <span data-i18n="skills.elec_transistor">Transistor</span></span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/integrated-circuit-svgrepo-com.svg" alt="icone" class="skill-icon skill-icon-black" style="width: 35px;height: 35px;"> <span data-i18n="skills.elec_ic">Integrated Circuits</span></span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/Three_PWM_types.svg.png" alt="icone" class="skill-icon skill-icon-black"> <span data-i18n="skills.elec_pwm">PWM/PPM Signal Modulation</span></span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/combinationalsystems.svg" alt="icone" class="skill-icon skill-icon-black" style="width: 35px;height: 35px;"> <span data-i18n="skills.elec_comb">Combinational Systems {Adder, Mux, Decoder, Encoder, ...}</span></span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/fuzzy.png" alt="icone" class="skill-icon" style="width: 35px;height: 35px;"> <span data-i18n="skills.elec_fuzzy">Fuzzy Logic</span></span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-sliders skill-icon"></i> <span data-i18n="skills.elec_pid">PID Control</span></span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/transformer-svgrepo-com.svg" alt="icone" class="skill-icon skill-icon-black" style="width: 35px;height: 35px;"> <span data-i18n="skills.elec_trafo">Transformers</span></span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/internet-of-things.png" alt="icone" class="skill-icon skill-icon-black" style="width: 35px;height: 35px;"> <span data-i18n="skills.elec_iot">IoT</span></span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/amplifier-svgrepo-com.svg" alt="icone" class="skill-icon skill-icon-black"> <span data-i18n="skills.elec_amp">Amplifier</span></span><span class="level">Lvl 6</span></div><div class="xp-bar"><div class="xp-progress" style="width:60%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><img src="img/Current_Source.svg" alt="icone" class="skill-icon skill-icon-black" style="width: 35px;height: 35px;"> <span data-i18n="skills.elec_sources">Current/Voltage Sources</span></span><span class="level">Lvl 6</span></div><div class="xp-bar"><div class="xp-progress" style="width:60%"></div></div></div>
+      </div>
+    </div>
+
+    <div class="habilidade-card">
+      <h3 class="skill-title"><i class="fa-solid fa-users skill-icon"></i><span data-i18n="skills.cat_softskills">Softskills</span></h3>
+      <div class="skills-container">
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-brain skill-icon"></i> <span data-i18n="skills.soft_logic">Logical Reasoning</span> ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-gears skill-icon"></i> <span data-i18n="skills.soft_detail">Attention to details</span> ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-bolt skill-icon"></i> <span data-i18n="skills.soft_proactivity">Proactivity/Autonomy</span> ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-forward-fast skill-icon"></i> <span data-i18n="skills.soft_agility">Agility and efficiency</span> ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-lightbulb skill-icon"></i> <span data-i18n="skills.soft_creative">Creative thinking/process innovation</span> ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-star skill-icon"></i> <span data-i18n="skills.soft_excellence">Search for excellence</span> ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-user-pen skill-icon"></i> <span data-i18n="skills.soft_self">Self-criticism</span> ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill" style="border:1px solid var(--accent); font-weight:bold;"><div class="skill-header"><span><i class="fa-solid fa-circle-check skill-icon"></i> <span data-i18n="skills.soft_feedback">Open to feedback and constructive criticism</span> ⭐</span><span class="level">Lvl 10</span></div><div class="xp-bar"><div class="xp-progress" style="width:100%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-heart-pulse skill-icon"></i> <span data-i18n="skills.soft_resilience">Resilience / dealing with pressure</span></span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-diagram-next skill-icon"></i> <span data-i18n="skills.soft_critical">Critical thinking</span></span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-handshake skill-icon"></i> <span data-i18n="skills.soft_empathy">Empathy</span></span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-gears skill-icon"></i> <span data-i18n="skills.soft_opt">Search for optimization</span></span><span class="level">Lvl 9</span></div><div class="xp-bar"><div class="xp-progress" style="width:90%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-comments skill-icon"></i> <span data-i18n="skills.soft_comm">Communication</span></span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-book-open skill-icon"></i> <span data-i18n="skills.soft_learn">Continuous Learning</span></span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-list-check skill-icon"></i> <span data-i18n="skills.soft_planning">Planning and Organization</span></span><span class="level">Lvl 8</span></div><div class="xp-bar"><div class="xp-progress" style="width:80%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-users skill-icon"></i> <span data-i18n="skills.soft_team">Teamwork</span></span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+        <div class="skill"><div class="skill-header"><span><i class="fa-solid fa-comments skill-icon"></i> <span data-i18n="skills.soft_listening">Active listening</span></span><span class="level">Lvl 7</span></div><div class="xp-bar"><div class="xp-progress" style="width:70%"></div></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <section id="projetos" class="projetos-conteudo">
+  <h2 data-i18n="projects.title">Projects</h2>
+  <p data-i18n="projects.subtitle">Explore my projects and discover how I apply my skills in each of them.</p>
+  <audio id="hover-sound" src="audio/hoverprojetos.wav" preload="auto"></audio>
+  
+  <div class="projects-grid" id="projects-grid">
+    <!-- Project: synespark -->
+    <div class="projeto-card">
+      <a href="https://syne-spark.com/" target="_blank">
+        <img src="img/projects/synespark.webp" alt="synespark" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.synespark">synespark</h3>
+      </div>
+    </div>
+
+    <!-- Project: Milton Silva Junior Advocacia (2026-05) -->
+    <div class="projeto-card">
+      <a href="https://miltonsilvajunior-adv.com.br/" target="_blank">
+        <img src="img/projects/miltonadvogado.webp" alt="Milton Silva Junior Advocacia" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.miltonadvogado">Milton Silva Junior Advocacia</h3>
+      </div>
+    </div>
+
+    <!-- Project: AcademyFlow (2026-05) -->
+    <div class="projeto-card">
+      <a href="https://academyflow-a957a.web.app/app" target="_blank">
+        <img src="img/projects/AcademyFlow.webp" alt="AcademyFlow" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.academyflow">AcademyFlow</h3>
+      </div>
+    </div>
+
+    <!-- Project: LB Clips (2026-05) -->
+    <div class="projeto-card">
+      <a href="https://lbclips.web.app/" target="_blank">
+        <img src="img/projects/LB_Clips.webp" alt="LB Clips" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.lbclips">LB Clips</h3>
+      </div>
+    </div>
+
+    <!-- Project: LB Mentors (2026-05) -->
+    <div class="projeto-card">
+      <a href="https://lbcourses.web.app/" target="_blank">
+        <img src="img/projects/LB_Mentors.webp" alt="LB Mentors" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.lbmentors">LB Mentors</h3>
+      </div>
+    </div>
+
+    <!-- Project: Disk Gelo (2026-04) -->
+    <div class="projeto-card">
+      <a href="https://diskgelo.online/" target="_blank">
+        <img src="img/projects/diskgelo.webp" alt="Disk Gelo" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.diskgelo">Disk Gelo</h3>
+      </div>
+    </div>
+
+    <!-- Project: AutoForte Gestão (2026-04) -->
+    <div class="projeto-card">
+      <a href="https://autofortegestao.web.app/" target="_blank">
+        <img src="img/projects/autofortegestao.webp" alt="AutoForte Gestão" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.autofortegestao">AutoForte Gestão</h3>
+      </div>
+    </div>
+
+    <!-- Project: openhouse (2026-03) -->
+    <div class="projeto-card">
+      <a href="https://openhouseparty.co/" target="_blank">
+        <img src="img/projects/openhouse.webp" alt="openhouse" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.openhouse">openhouse</h3>
+      </div>
+    </div>
+
+    <!-- Project: LB Inbox Flow (2026-Q1) -->
+    <div class="projeto-card">
+      <a href="https://originals-manage.web.app/" target="_blank">
+        <img src="img/projects/lbinboxflow.webp" alt="LB Inbox Flow" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.lbinboxflow">LB Inbox Flow</h3>
+      </div>
+    </div>
+
+    <!-- Project: LBTracking (2026-Q1) -->
+    <div class="projeto-card">
+      <a href="https://lbtracking-5a657.web.app/" target="_blank">
+        <img src="img/projects/LBTracking.webp" alt="LBTracking" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.lbtracking">LBTracking</h3>
+      </div>
+    </div>
+
+    <!-- Project: LBSolutions (2026-Q1) -->
+    <div class="projeto-card">
+      <a href="https://lbsolutions.web.app/?lang=pt" target="_blank">
+        <img src="img/projects/LBSolutions.webp" alt="LBSolutions" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.lbsolutions">LBSolutions</h3>
+      </div>
+    </div>
+
+    <!-- Project: ornato (2026-Q1) -->
+    <div class="projeto-card">
+      <a href="https://ornatosublimacao.com/" target="_blank">
+        <img src="img/projects/ornato.webp" alt="ornato" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.ornato">ornato</h3>
+      </div>
+    </div>
+
+    <!-- Project 1: Export HTML PDF (Most Recent - 2026) -->
+    <div class="projeto-card">
+      <a href="https://github.com/MathSchumacher/Export-HTML-PDF" target="_blank">
+        <img src="img/export-html-pdf.png" alt="Export HTML PDF" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.export_html_pdf">Export HTML PDF</h3>
+      </div>
+    </div>
+
+    <!-- Project 2: Arcade Lunar -->
+    <div class="projeto-card">
+      <a href="https://github.com/MathSchumacher/Arcade_Lunar" target="_blank">
+        <img src="img/arcadelunar.png" alt="Arcade Lunar" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.arcadelunar">Arcade Lunar</h3>
+      </div>
+    </div>
+
+
+    <!-- Project 2: AXIO -->
+    <div class="projeto-card">
+      <a href="#" target="_blank">
+        <img src="img/axio.png" alt="AXIO" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.axio">AXIO</h3>
+      </div>
+    </div>
+
+    <!-- Project 3: UniT Play -->
+    <div class="projeto-card">
+      <a href="https://github.com/MathSchumacher/UniT_Play_AndroidTV_App" target="_blank">
+        <img src="img/UniTPlay.png" alt="UniT Play" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.unitplay">UniT Play</h3>
+      </div>
+    </div>
+
+    <!-- Project 4: ativarecargas.com -->
+    <div class="projeto-card">
+      <a href="https://ativarecargas.com/" target="_blank">
+        <img src="img/ativarecargas.png" alt="Ativar Recargas" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.ativarecargas">ativarecargas.com</h3>
+      </div>
+    </div>
+
+    <!-- Project 5: Discord Username SearchByID -->
+    <div class="projeto-card">
+      <a href="https://mathschumacher-discord-username-searchbyid-app-xlmg9n.streamlit.app/" target="_blank">
+        <img src="img/Discord_Username_SearchByID.webp" alt="Discord_Username_SearchByID" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.discord_search">Discord Username SearchByID</h3>
+      </div>
+    </div>
+
+    <!-- Project 6: Announce Bot -->
+    <div class="projeto-card">
+      <a href="https://github.com/MathSchumacher/Announce-Discord-Bot" target="_blank">
+        <img src="img/Announce_Bot.webp" alt="Announce_Bot" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.announce_bot">Announce Bot</h3>
+      </div>
+    </div>
+
+    <!-- Hidden projects (shown on "See More") -->
+    <!-- Project 7: Discord Message Deleter -->
+    <div class="projeto-card project-hidden">
+      <a href="https://github.com/MathSchumacher/Discord-message-deleter" target="_blank">
+        <img src="img/Discord-Message-Deleter.webp" alt="Discord Message Deleter" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.discord_msg_deleter">Discord Message Deleter</h3>
+      </div>
+    </div>
+
+    <!-- Project 8: Discord Account Deleter -->
+    <div class="projeto-card project-hidden">
+      <a href="https://github.com/MathSchumacher/Discord-account-deleter" target="_blank">
+        <img src="img/Discord-Account-Deleter.webp" alt="Discord-Account-Deleter" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.discord_deleter">Discord Account Deleter</h3>
+      </div>
+    </div>
+
+    <!-- Project 9: AI Agent -->
+    <div class="projeto-card project-hidden">
+      <img src="img/AI-AGENT.webp" alt="AI Agent" class="projeto-img">
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.ai_agent">AI Agent-Database-WhatsAPI-Integrated</h3>
+      </div>
+    </div>
+
+    <!-- Project 10: YOLO Car Detection Network -->
+    <div class="projeto-card project-hidden">
+      <a href="https://github.com/MathSchumacher/Yolo-car-detection-network" target="_blank">
+        <img src="img/yolo-car-detection-network.png" alt="YOLO Car Detection Network" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.yolo_car_detection">YOLO Car Detection Network</h3>
+      </div>
+    </div>
+
+    <!-- Project 11: Pulsar -->
+    <div class="projeto-card project-hidden">
+      <a href="https://github.com/MathSchumacher/Pulsar-Document-Everything" target="_blank">
+        <img src="img/pulsar.png" alt="Pulsar" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.pulsar">Pulsar: Document Everything</h3>
+      </div>
+    </div>
+
+    <!-- Project 12: AI Podcast -->
+    <div class="projeto-card project-hidden">
+      <img src="img/podcastia.png" alt="Podcastia" class="projeto-img">
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.ai_podcast">A.I. Podcast</h3>
+        
+        <!-- Custom Audio Player -->
+        <div class="custom-audio-player" data-src="audio/PODCAST_IA_GAMERS_DESCONECTADOS.mp3">
+          <button class="audio-play-btn" aria-label="Play/Pause">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <div class="audio-progress-container">
+            <div class="audio-progress-bar">
+              <div class="audio-progress-fill"></div>
+              <div class="audio-progress-thumb"></div>
+            </div>
+            <div class="audio-time">
+              <span class="audio-current">0:00</span>
+              <span class="audio-separator">/</span>
+              <span class="audio-duration">0:00</span>
+            </div>
+          </div>
+          <div class="audio-volume-container">
+            <button class="audio-volume-btn" aria-label="Mute/Unmute">
+              <i class="fa-solid fa-volume-high"></i>
+            </button>
+            <input type="range" class="audio-volume-slider" min="0" max="100" value="100">
+          </div>
+          <div class="audio-menu-container">
+            <button class="audio-menu-btn" aria-label="Options">
+              <i class="fa-solid fa-ellipsis-vertical"></i>
+            </button>
+            <div class="audio-menu">
+              <div class="audio-speed-control">
+                <span>Speed:</span>
+                <button class="speed-btn" data-speed="0.5">0.5x</button>
+                <button class="speed-btn" data-speed="0.75">0.75x</button>
+                <button class="speed-btn active" data-speed="1">1x</button>
+                <button class="speed-btn" data-speed="1.5">1.5x</button>
+                <button class="speed-btn" data-speed="2">2x</button>
+              </div>
+              <a class="audio-download-btn" href="audio/PODCAST_IA_GAMERS_DESCONECTADOS.mp3" download>
+                <i class="fa-solid fa-download"></i> Download
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 13: Softstarter -->
+    <div class="projeto-card project-hidden">
+      <a href="https://docs.google.com/document/d/1ITVaGNtgBF4VfM1NHD2KQcYtf6nExySNWHqVnppAMSQ/edit?usp=sharing" target="_blank">
+        <img src="img/softstarter.png" alt="Softstarter" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.softstarter">Three-Phase Softstarter</h3>
+      </div>
+    </div>
+
+    <!-- Project 14: Intelligent Recruitment -->
+    <div class="projeto-card project-hidden">
+      <img src="img/recrutamentointeligente.png" alt="Recrutamento Inteligente" class="projeto-img">
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.intelligent_recruitment">Intelligent Recruitment</h3>
+      </div>
+    </div>
+
+    <!-- Project 15: Solar Tracker -->
+    <div class="projeto-card project-hidden">
+      <img src="img/solartracker.png" alt="Solar Tracker" class="projeto-img">
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.solar_tracker">Solar Tracker</h3>
+      </div>
+    </div>
+
+    <!-- Project 16: Wireless Transmission -->
+    <div class="projeto-card project-hidden">
+      <a href="https://docs.google.com/document/d/199Pod4dS-olqmlwB4puJ6CoCi9kKwoZTorV2IaG2TDs/edit?usp=sharing" target="_blank">
+        <img src="img/Transmissaoeletricasemfio.png" alt="Eletric Transmission" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.wireless_transmission">Wireless Electricity Transmission</h3>
+      </div>
+    </div>
+
+    <!-- Project 17: Smart Traffic -->
+    <div class="projeto-card project-hidden">
+      <a href="https://docs.google.com/document/d/1VHP_fiuv8FyKaw4MvzUzE-ajXloyYxX6bDrlC456yps/edit?usp=sharing" target="_blank">
+        <img src="img/smarttraffic.png" alt="Smart Traffic" class="projeto-img">
+      </a>
+      <div class="projeto-overlay">
+        <h3 data-i18n="projects.smart_traffic">Smart Traffic</h3>
+      </div>
+    </div>
+  </div>
+
+  <!-- See More Button -->
+  <div class="see-more-container">
+    <button id="see-more-projects" class="btn primary see-more-btn" data-i18n="projects.see_more">
+      <i class="fa-solid fa-chevron-down"></i> See More Projects
+    </button>
+  </div>
+</section>
+
+  <section id="experiencia">
+  <h2 data-i18n="experience.title">Experience</h2>
+  <div class="modern-timeline-container">
+    <div class="modern-timeline-item">
+      <div class="timeline-dot-glow"></div>
+      <div class="timeline-content glass-card hover-lift">
+        <div class="exp-header-row">
+          <div class="exp-title-group">
+            <h3 data-i18n="experience.fullstack.role">Full-Stack Developer</h3>
+            <span class="exp-company badge-accent">Full-Stack Development</span>
+          </div>
+          <span class="exp-date" data-i18n="experience.fullstack.duration">6 years · 2019 — Present</span>
+        </div>
+        <div class="exp-body" data-i18n="experience.fullstack.desc">
+          <p>Development of web systems, custom platforms, APIs, and data-oriented applications with Node.js, TypeScript, React, Next.js, and PostgreSQL.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <!-- Music Modal Overlay -->
+  <div class="music-modal-overlay" id="music-modal-overlay"></div>
+  
+  <!-- Music Modal -->
+  <div class="music-modal" id="music-modal" role="dialog" aria-modal="true" aria-label="Music Player">
+    <!-- Playlist Sidebar -->
+    <div class="music-playlist-sidebar" id="playlist-panel" aria-label="Song playlist">
+      <div class="playlist-sidebar-header">
+        <span class="playlist-sidebar-title">
+          <img src="img/playlist-icon.png" alt="" class="playlist-icon-img">
+          <span data-i18n="music.playlist">Playlist</span>
+          <span class="playlist-count-badge" id="playlist-count">0</span>
+        </span>
+        <div class="playlist-header-actions">
+          <button class="playlist-action-btn" id="play-playlist-btn" title="Play Playlist" aria-label="Play Playlist">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <button class="playlist-action-btn" id="export-playlist-btn" title="Export Playlist" aria-label="Export Playlist">
+            <i class="fa-solid fa-download"></i>
+          </button>
+          <button class="playlist-action-btn" id="playlist-clear-btn" title="Clear Playlist" aria-label="Clear Playlist">
+            <i class="fa-solid fa-trash"></i>
+          </button>
+        </div>
+      </div>
+      <div class="playlist-mode-indicator" id="playlist-mode-indicator" style="display: none;">
+        <i class="fa-solid fa-compact-disc fa-spin"></i>
+        <span>Playing Playlist</span>
+      </div>
+      <div class="playlist-empty-state" id="playlist-empty">
+        <i class="fa-regular fa-star"></i>
+        <p data-i18n="music.playlistEmpty">Star songs to build your playlist</p>
+      </div>
+      <div class="playlist-items" id="playlist-items" role="list">
+        <!-- Playlist items will be dynamically generated -->
+      </div>
+    </div>
+    
+    <!-- Main Content Wrapper -->
+    <div class="music-modal-content">
+      <div class="music-modal-header">
+        <div class="music-modal-title">
+          <i class="fa-solid fa-music"></i>
+          <span data-i18n="music.title">My Music Collection</span>
+          <span class="playlist-playing-badge" id="playlist-playing-badge" style="display: none;">
+            <i class="fa-solid fa-list-check"></i> Playlist
+          </span>
+        </div>
+        <div class="music-modal-controls">
+          <button class="music-modal-btn playlist-toggle-btn" id="playlist-toggle-btn" title="My Playlist">
+            <img src="img/playlist-icon.png" alt="Playlist" class="playlist-toggle-icon">
+          </button>
+          <button class="music-modal-btn minimize-btn" id="minimize-modal-btn" aria-label="Minimize">
+            <i class="fa-solid fa-minus"></i>
+          </button>
+          <button class="music-modal-btn close-btn" id="close-modal-btn" aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+      
+      <div class="music-album-grid" id="music-album-grid">
+        <!-- Album cards will be dynamically generated -->
+      </div>
+      
+      <div class="music-player" id="music-player" style="display: none;" role="region" aria-label="Now Playing">
+        <div class="music-player-info">
+          <img class="music-player-cover" id="player-cover" src="" alt="Album Cover">
+          <div class="music-player-details">
+            <div class="music-player-title" id="player-title">Select a song</div>
+          </div>
+        </div>
+        <div class="music-player-controls">
+          <button class="music-player-btn shuffle-btn" id="shuffle-btn" title="Shuffle" data-i18n-title="music.shuffle">
+            <i class="fa-solid fa-shuffle"></i>
+          </button>
+          <button class="music-player-btn" id="prev-btn" aria-label="Previous">
+            <i class="fa-solid fa-backward-step"></i>
+          </button>
+          <button class="music-player-btn play-btn" id="main-play-btn" aria-label="Play">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <button class="music-player-btn" id="next-btn" aria-label="Next">
+            <i class="fa-solid fa-forward-step"></i>
+          </button>
+          <div class="player-volume-container">
+            <button class="music-player-btn volume-btn" id="volume-btn" aria-label="Volume">
+              <i class="fa-solid fa-volume-high"></i>
+            </button>
+            <input type="range" class="player-volume-slider" id="player-volume-slider" min="0" max="100" value="100">
+          </div>
+        </div>
+        <div class="music-progress-container">
+          <span class="music-progress-time" id="current-time">0:00</span>
+          <div class="music-progress-bar" id="music-progress-bar">
+            <div class="music-progress-fill" id="music-progress-fill"></div>
+          </div>
+          <span class="music-progress-time" id="duration-time">0:00</span>
+        </div>
+        <div class="music-player-extras">
+          <div class="player-speed-control">
+            <button class="speed-btn active" data-speed="1">1x</button>
+            <button class="speed-btn" data-speed="1.25">1.25x</button>
+            <button class="speed-btn" data-speed="1.5">1.5x</button>
+            <button class="speed-btn" data-speed="2">2x</button>
+          </div>
+          <a class="player-download-btn" id="player-download-btn" href="" download title="Download" data-i18n-title="music.download">
+            <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mini Music Player (shown when modal is minimized) -->
+  <div class="mini-music-player" id="mini-music-player">
+    <div class="mini-player-header">
+      <img class="mini-player-cover" id="mini-player-cover" src="" alt="Cover">
+      <div class="music-player-title" id="mini-player-title">Select a song</div>
+      <div class="mini-playlist-indicator" id="mini-playlist-indicator" title="Playlist Active" style="display: none;">
+        <i class="fa-solid fa-list-ul"></i>
+      </div>
+      <div class="mini-player-actions">
+        <button class="mini-player-expand" id="expand-player-btn" aria-label="Expand">
+          <i class="fa-solid fa-expand"></i>
+        </button>
+        <button class="mini-player-close" id="mini-close-btn" aria-label="Close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+    </div>
+    <div class="music-player-controls">
+      <button class="music-player-btn shuffle-btn" id="mini-shuffle-btn" title="Shuffle" data-i18n-title="music.shuffle">
+        <i class="fa-solid fa-shuffle"></i>
+      </button>
+      <button class="music-player-btn" id="mini-prev-btn" aria-label="Previous">
+        <i class="fa-solid fa-backward-step"></i>
+      </button>
+      <button class="music-player-btn play-btn" id="mini-play-btn" aria-label="Play">
+        <i class="fa-solid fa-play"></i>
+      </button>
+      <button class="music-player-btn" id="mini-next-btn" aria-label="Next">
+        <i class="fa-solid fa-forward-step"></i>
+      </button>
+    </div>
+    <div class="mini-player-volume">
+      <button class="music-player-btn mini-volume-btn" id="mini-volume-btn" aria-label="Volume">
+        <i class="fa-solid fa-volume-high"></i>
+      </button>
+      <input type="range" class="mini-volume-slider" id="mini-volume-slider" min="0" max="100" value="100">
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p data-i18n="footer.rights">© 2026 Gael Alves. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jsrsasign/10.5.27/jsrsasign-all-min.js"></script>
+  <script src="https://apis.google.com/js/api.js"></script>
+  <script src="script.js"></script>
+  
+  <!-- Mobile-specific dropdown and close button handlers -->
+  <script>
+    (function() {
+      // Check if mobile viewport
+      var isMobile = window.matchMedia('(max-width: 768px)').matches;
+      console.log('Viewport check - isMobile:', isMobile);
+      if (!isMobile) return;
+      
+      console.log('Mobile mode detected - initializing mobile dropdowns');
+      
+      function initMobileUI() {
+        // Get specific dropdown elements
+        var contactTrigger = document.querySelector('.btn-contact');
+        var contactDropdown = document.getElementById('contact-dropdown');
+        var langTrigger = document.querySelector('.translate-btn');
+        var langDropdown = document.getElementById('language-options');
+        
+        console.log('Elements found:', {
+          contactTrigger: !!contactTrigger,
+          contactDropdown: !!contactDropdown,
+          langTrigger: !!langTrigger,
+          langDropdown: !!langDropdown
+        });
+        
+        // Remove default Bootstrap data attributes if present to prevent interference
+        if (contactTrigger) {
+          contactTrigger.removeAttribute('data-bs-toggle');
+          contactTrigger.removeAttribute('data-toggle');
+        }
+        if (langTrigger) {
+          langTrigger.removeAttribute('data-bs-toggle');
+          langTrigger.removeAttribute('data-toggle');
+        }
+        
+        // Store original parent references for restoring later
+        var contactDropdownParent = contactDropdown ? contactDropdown.parentElement : null;
+        var langDropdownParent = langDropdown ? langDropdown.parentElement : null;
+        
+        // Force center dropdown by moving to body (escapes backdrop-filter containing block)
+        function forceCenterDropdown(dropdown) {
+          if (!dropdown) return;
+          // Move to body to escape header's backdrop-filter containing block
+          document.body.appendChild(dropdown);
+          var s = dropdown.style;
+          s.setProperty('display', 'flex', 'important');
+          s.setProperty('position', 'fixed', 'important');
+          s.setProperty('top', '50%', 'important');
+          s.setProperty('left', '50%', 'important');
+          s.setProperty('right', 'auto', 'important');
+          s.setProperty('bottom', 'auto', 'important');
+          s.setProperty('transform', 'translate(-50%, -50%)', 'important');
+          s.setProperty('width', '90%', 'important');
+          s.setProperty('max-width', '340px', 'important');
+          s.setProperty('margin', '0', 'important');
+          s.setProperty('z-index', '10002', 'important');
+        }
+        
+        function resetDropdownStyles(dropdown, originalParent) {
+          if (!dropdown) return;
+          dropdown.removeAttribute('style');
+          // Move back to original parent
+          if (originalParent) {
+            originalParent.appendChild(dropdown);
+          }
+        }
+        
+        // Contact dropdown toggle
+        if (contactTrigger && contactDropdown) {
+          contactTrigger.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            console.log('Contact trigger clicked');
+            // Close language dropdown if open
+            if (langDropdown) {
+              langDropdown.classList.remove('show');
+              resetDropdownStyles(langDropdown, langDropdownParent);
+            }
+            contactDropdown.classList.toggle('show');
+            if (contactDropdown.classList.contains('show')) {
+              forceCenterDropdown(contactDropdown);
+            } else {
+              resetDropdownStyles(contactDropdown, contactDropdownParent);
+            }
+            console.log('Contact dropdown show class:', contactDropdown.classList.contains('show'));
+          }, true); // Use capture phase
+        }
+        
+        // Language dropdown toggle
+        if (langTrigger && langDropdown) {
+          langTrigger.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            console.log('Language trigger clicked');
+            // Close contact dropdown if open
+            if (contactDropdown) {
+              contactDropdown.classList.remove('show');
+              resetDropdownStyles(contactDropdown, contactDropdownParent);
+            }
+            langDropdown.classList.toggle('show');
+            if (langDropdown.classList.contains('show')) {
+              forceCenterDropdown(langDropdown);
+            } else {
+              resetDropdownStyles(langDropdown, langDropdownParent);
+            }
+            console.log('Language dropdown show class:', langDropdown.classList.contains('show'));
+          }, true); // Use capture phase
+        }
+        
+        // Close button handler (using event delegation)
+        document.addEventListener('click', function(e) {
+          if (e.target.closest('.mobile-close-btn')) {
+            e.preventDefault();
+            e.stopPropagation();
+            console.log('Close button clicked');
+            var dropdown = e.target.closest('.dropdown-content');
+            if (dropdown) {
+              dropdown.classList.remove('show');
+              // Determine correct parent
+              var parent = (dropdown === contactDropdown) ? contactDropdownParent : langDropdownParent;
+              resetDropdownStyles(dropdown, parent);
+            }
+          }
+        }, true);
+        
+        // Click outside to close
+        document.addEventListener('click', function(e) {
+          // If clicking outside any dropdown and outside triggers
+          if (!e.target.closest('.dropdown-content') && 
+              !e.target.closest('.btn-contact') && 
+              !e.target.closest('.translate-btn')) {
+            // Close all open dropdowns
+            if (contactDropdown && contactDropdown.classList.contains('show')) {
+              contactDropdown.classList.remove('show');
+              resetDropdownStyles(contactDropdown, contactDropdownParent);
+            }
+            if (langDropdown && langDropdown.classList.contains('show')) {
+              langDropdown.classList.remove('show');
+              resetDropdownStyles(langDropdown, langDropdownParent);
+            }
+          }
+        });
+        
+        // Inject close button into language options when populated
+        function addLangCloseButton() {
+          if (langDropdown && langDropdown.children.length > 0 && !langDropdown.querySelector('.mobile-close-btn')) {
+            var closeBtn = document.createElement('button');
+            closeBtn.className = 'mobile-close-btn';
+            closeBtn.setAttribute('aria-label', 'Close menu');
+            closeBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+            langDropdown.insertBefore(closeBtn, langDropdown.firstChild);
+            console.log('Added close button to language dropdown');
+          }
+        }
+        
+        // Initial check
+        addLangCloseButton();
+        
+        // Observe for dynamic language options
+        if (langDropdown) {
+          var observer = new MutationObserver(addLangCloseButton);
+          observer.observe(langDropdown, { childList: true });
+        }
+        
+        console.log('Mobile UI initialization complete');
+      }
+      
+      // Execute when DOM is ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initMobileUI);
+      } else {
+        initMobileUI();
+      }
+    })();
+  </script>
+  
+  <div id="spotify-player" class="spotify-player">
+    <iframe style="border-radius:12px"
+      src="https://open.spotify.com/embed/playlist/2JOIjqFF4YfSw5Wg8eLDjK?utm_source=generator"
+      width="300" height="152" frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
+    </iframe>
+    <button id="close-spotify" class="close-spotify">×</button>
+  </div>
+</body>
+</html>
