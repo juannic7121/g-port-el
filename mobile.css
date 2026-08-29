@@ -1031,8 +1031,57 @@ body.light .music-playlist-sidebar::before {
 
 /* ===== HERO SECTION ===== */
 .hero {
-  padding: var(--spacing-lg) 0;
+  position: relative;
+  min-height: max(100svh, calc(100vw * 4 / 3 * 0.85));
+  padding: 1.25rem 0 1.75rem;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.hero-portrait {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  z-index: 0;
+  pointer-events: none;
+  background-color: var(--bg);
+  background-image: url('img/hero-portrait.png');
+  background-size: 100vw auto;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+
+.hero-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 10, 15, 0.12) 0%,
+    rgba(10, 10, 15, 0.28) 32%,
+    rgba(10, 10, 15, 0.78) 58%,
+    var(--bg) 78%
+  );
+}
+
+body.light .hero-portrait::after {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 251, 240, 0.12) 0%,
+    rgba(255, 251, 240, 0.35) 36%,
+    rgba(255, 251, 240, 0.82) 62%,
+    var(--bg) 80%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
 }
 
 .hero h1,
